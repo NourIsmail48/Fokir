@@ -1,0 +1,295 @@
+@media (max-width: 1300px) {
+    nav .container .logo{
+        width: 20%;
+    }
+    nav .container .links ul{
+        background-color: var(--second-color);
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translate(-50%, 100%);
+        width: 80%;
+        height: 0;
+        flex-direction: column;
+        text-align: center;
+        border-radius: 5px;
+        padding: 0px 0px;
+        column-gap: 0px;
+        row-gap: 15px;
+        transition-duration: 1s;
+        overflow: hidden;
+    }
+    nav .container .links .button:focus + ul{
+        height: 255.2px;
+        padding: 20px 0px;
+    }
+    nav .container .links .button{
+        width: 50px;
+        height: 40px;
+        background-color: transparent;
+        border: 1px solid var(--main-color);
+        border-radius: 5px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    nav .container .links .button .span{
+        display: block;
+        width: 60%;
+        height: 2px;
+        background-color: var(--main-color);
+    }
+    #About .container{
+        flex-wrap: wrap;
+    }
+    #About .container .part{
+        width: 100%;
+    }
+    #About .container .part1{
+        margin-bottom: 50px;
+    }
+    #About .container .part1 .frame{
+        width: 280px;
+    }
+    #About .container .part2 .info .col{
+        flex-basis: 100%;
+    }
+    #About .container .part2 .buttons button{
+        padding: 10px 20px;
+        font-size: 12px;
+    }
+    #Services .content .box{
+        width: 100%;
+    }
+    #Services .content .box:not(:last-child){
+        margin-bottom: 30px;
+    }
+    #Portfolio .content .box{
+        width: 100%;
+    }
+    #Portfolio .content .box .item .layout a{
+        font-size: 13px;
+        padding: 10px 15px;
+    }
+    #Portfolio .content .box .item .layout a i{
+        font-size: 12px;
+    }
+    #Blog .content .box{
+        width: 100%;
+    }
+    #Blog .content .box:not(:last-child){
+        margin-bottom: 20px;
+    }
+    #Blog .content .box .item{
+        width: 280px;
+    }
+    #ContactUs form{
+        width: 80%;
+    }
+    #ContactUs form .box:nth-of-type(1),
+    #ContactUs form .box:nth-of-type(2){
+        width: 100%;
+    }
+    #ContactUs form .box:nth-of-type(1) .item{
+        margin-right: 0px;
+    }
+    #ContactUs form .box:nth-of-type(2) .item{
+        margin-left: 0px;
+    }
+    #ContactUs form button{
+        width: 100%;
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+    nav .container .logo{
+        width: 15%;
+    }
+    #About .container .part2 .buttons button{
+        padding: 12px 22px;
+        font-size: 14px;
+    }
+    #Services .content .box .item{
+        width: 280px;
+        margin: auto;
+    }
+    #Portfolio .content .box .item .layout a{
+        font-size: 15px;
+        padding: 10px 20px;
+    }
+    #Portfolio .content .box .item .layout a i{
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    nav .container .logo{
+        width: 10%;
+    }
+    #About .container .part2 .info .col{
+        flex-basis: 50%;
+    }
+    #About .container .part2 .buttons button{
+        padding: 15px 25px;
+        font-size: 16px;
+    }
+    #Services .content .box{
+        width: 50%;
+    }
+    #Services .content .box .item{
+        width: initial;
+        margin: 0px;
+        margin-inline: 10px;
+    }
+    #Portfolio .content .box{
+        width: 50%;
+    }
+    #Portfolio .content .box .item .layout h3{
+        font-size: 15px;
+    }
+    #Portfolio .content .box .item .layout a{
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+    #Portfolio .content .box .item .layout a i{
+        font-size: 12px;
+    }
+    #Blog .content .box{
+        width: 50%;
+    }
+    #Blog .content .box .item{
+        width: initial;
+        margin: 0 10px;
+    }
+    #Blog .content .box .item .body h4{
+        font-size: 18px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    nav .container .logo{
+        width: 8%;
+    }
+    #About .container .part{
+        width: 50%;
+    }
+    #About .container .part2 .info .col h5{
+        font-size: 12px;
+    }
+    #About .container .part2 .info .col p{
+        font-size: 12px;
+    }
+    #Services .content .box .item{
+        width: 280px;
+        margin: auto;
+    }
+    #Portfolio .content .box .item .layout h3{
+        font-size: 20px;
+    }
+    #Portfolio .content .box .item .layout a{
+        font-size: 15px;
+        padding: 10px 20px;
+    }
+    #Portfolio .content .box .item .layout a i{
+        font-size: 15px;
+    }
+    #Blog .content .box .item{
+        width: 280px;
+        margin: auto;
+    }
+    #Blog .content .box .item .body h4{
+        font-size: 20px;
+    }
+    #ContactUs form .box:nth-of-type(1),
+    #ContactUs form .box:nth-of-type(2){
+        width: 50%;
+    }
+    #ContactUs form .box:nth-of-type(1) .item{
+        margin-right: 5px;
+    }
+    #ContactUs form .box:nth-of-type(2) .item{
+        margin-left: 5px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    nav .container .logo{
+        width: 6%;
+    }
+    #About .container .part2 .buttons button{
+        font-size: 18px;
+    }
+    #About .container .part2 .info .col h5{
+        font-size: 14px;
+    }
+    #About .container .part2 .info .col p{
+        font-size: 14px;
+    }
+    #Services .content .box{
+        width: 25%;
+    }
+    #Services .content .box .item{
+        width: initial;
+        margin: 0px;
+        margin-inline: 10px;
+    }
+    #Services .content .box:nth-of-type(2) .item h5{
+        font-size: 17.5px;
+    }
+    #Portfolio .content .box{
+        width: 33.33%;
+    }
+    #Portfolio .content .box .item .layout h3{
+        font-size: 15px;
+    }
+    #Portfolio .content .box .item .layout a{
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+    #Portfolio .content .box .item .layout a i{
+        font-size: 12px;
+    }
+    #Blog .content .box{
+        width: 33.33%;
+    }
+    #Blog .content .box .item{
+        width: initial;
+        margin: 0 10px;
+    }
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+    #About .container .part2 .buttons button{
+        font-size: 20px;
+    }
+    #About .container .part2 .info .col h5{
+        font-size: 16px;
+    }
+    #About .container .part2 .info .col p{
+        font-size: 16px;
+    }
+    #Services .content .box:nth-of-type(2) .item h5{
+        font-size: 20px;
+    }
+    #Portfolio .content .box .item .layout h3{
+        font-size: 25px;
+    }
+    #Portfolio .content .box .item .layout a{
+        font-size: 15px;
+        padding: 10px 20px;
+    }
+    #Portfolio .content .box .item .layout a i{
+        font-size: 15px;
+    }
+    #Blog .content .box .item{
+        width: 300px;
+        margin: auto;
+    }
+    #ContactUs form{
+        width: 60%;
+    }
+    #ContactUs form button{
+        width: initial;
+    }
+}
