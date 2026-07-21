@@ -165,6 +165,9 @@
     #Blog .content .box .item .body h4{
         font-size: 18px;
     }
+    #Blog .content .box:nth-of-type(2) .item .body h4{
+        font-size: 16px;
+    }
 }
 
 @media (min-width: 769px) and (max-width: 1300px) {
@@ -174,11 +177,23 @@
     #About .container .part{
         width: 50%;
     }
+    #About .container .part .item{
+        margin: 0px 5px;
+    }
     #About .container .part2 .info .col h5{
         font-size: 12px;
     }
+    #About .container .part2 .info .col:nth-of-type(6) h5{
+        font-size: 10px;
+    }
     #About .container .part2 .info .col p{
         font-size: 12px;
+    }
+    #About .container .part2 .info .col:nth-of-type(6) p{
+        font-size: 10px;
+    }
+    #About .container .part2 .buttons button{
+        padding: 15px 20px;
     }
     #Services .content .box .item{
         width: 280px;
@@ -234,8 +249,8 @@
         margin: 0px;
         margin-inline: 10px;
     }
-    #Services .content .box:nth-of-type(2) .item h5{
-        font-size: 17.5px;
+    #Services .content .box .item h5{
+        font-size: 16px;
     }
     #Portfolio .content .box{
         width: 33.33%;
